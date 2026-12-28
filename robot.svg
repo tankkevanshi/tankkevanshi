@@ -1,19 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
-  <line x1="150" y1="50" x2="150" y2="25" stroke="#1d4ed8" stroke-width="6"/>
-  <circle cx="150" cy="20" r="9" fill="#38bdf8">
+  <line x1="150" y1="40" x2="150" y2="20" stroke="#1d4ed8" stroke-width="6"/>
+  <circle cx="150" cy="17" r="9" fill="#38bdf8">
     <animate attributeName="r" values="7;11;7" dur="1.2s" repeatCount="indefinite"/>
   </circle>
-  <rect x="80" y="50" width="140" height="105" rx="30" fill="#3b82f6"/>
-  <rect x="98" y="72" width="104" height="58" rx="20" fill="#0f172a"/>
-  <ellipse cx="127" cy="101" rx="10" ry="10" fill="#7dd3fc">
-    <animate attributeName="ry" values="10;10;1;10" keyTimes="0;0.9;0.95;1" dur="3s" repeatCount="indefinite"/>
-  </ellipse>
-  <ellipse cx="173" cy="101" rx="10" ry="10" fill="#7dd3fc">
-    <animate attributeName="ry" values="10;10;1;10" keyTimes="0;0.9;0.95;1" dur="3s" repeatCount="indefinite"/>
-  </ellipse>
-  <rect x="85" y="165" width="130" height="70" rx="10" fill="#1e293b" stroke="#93c5fd" stroke-width="3"/>
-  <text x="150" y="210" text-anchor="middle" font-family="monospace" font-size="30" font-weight="bold" fill="#38bdf8">&lt;/&gt;
-    <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
-  </text>
-  <rect x="60" y="235" width="180" height="12" rx="6" fill="#94a3b8"/>
+  <rect x="85" y="40" width="130" height="95" rx="30" fill="#3b82f6"/>
+  <rect x="102" y="60" width="96" height="52" rx="18" fill="#0f172a"/>
+  <circle cx="128" cy="86" r="9" fill="#7dd3fc"/>
+  <circle cx="172" cy="86" r="9" fill="#7dd3fc"/>
+  <rect x="110" y="138" width="80" height="50" rx="16" fill="#2563eb"/>
+  <rect x="75" y="150" width="150" height="85" rx="8" fill="#1e293b" stroke="#93c5fd" stroke-width="3"/>
+  <rect x="90" y="166" height="7" rx="3" fill="#38bdf8">
+    <animate attributeName="width" values="0;80;80" keyTimes="0;0.3;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="105" y="185" height="7" rx="3" fill="#a78bfa">
+    <animate attributeName="width" values="0;0;100;100" keyTimes="0;0.3;0.6;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="90" y="204" height="7" rx="3" fill="#4ade80">
+    <animate attributeName="width" values="0;0;65;65" keyTimes="0;0.6;0.9;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="50" y="235" width="200" height="13" rx="6" fill="#94a3b8"/>
+  <circle cx="62" cy="225" r="14" fill="#60a5fa">
+    <animate attributeName="cy" values="225;213;225" dur="0.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="238" cy="225" r="14" fill="#60a5fa">
+    <animate attributeName="cy" values="213;225;213" dur="0.4s" repeatCount="indefinite"/>
+  </circle>
 </svg>
