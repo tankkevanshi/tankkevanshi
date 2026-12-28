@@ -6,7 +6,7 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" src="https://api.dicebear.com/9.x/bottts/svg?seed=Kevanshi" width="180" alt="Robot">
+<img align="right" src="https://raw.githubusercontent.com/tankkevanshi/tankkevanshi/main/coding-robot.svg" width="260" alt="Coding robot" />
 
 - 🎓 First-year **BCA** student
 - 🤖 Learning **AI and Machine Learning**
